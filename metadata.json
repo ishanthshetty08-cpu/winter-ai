@@ -1,0 +1,6 @@
+{
+  "name": "ClearWinter",
+  "description": "GenAI-powered winter smog and urban air pollution assistant for families and communities, delivering tailored low-emission routines, indoor air hacks, and measurable direct-impact guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
